@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T06:16:29Z",
-    "total_records": 3467,
+    "last_updated": "2026-12-18T12:14:07Z",
+    "total_records": 3470,
     "source_url": "https://www.enforcementtracker.com/",
     "attribution": "enforcementtracker.com, provided by CMS",
     "license": "Creative Commons BY-NC-SA 4.0",
@@ -9,6 +9,21 @@
     "note": "Party names are redacted (SHA-256 hash). Visit the detail_url for full information."
   },
   "fines": [
+    {
+      "etid": 3468,
+      "country_code": "ROMANIA",
+      "country": "Romania",
+      "authority": "Romanian National Supervisory Authority for Personal Data Processing (ANSPDCP)",
+      "party_hash": "507b339e0ac1",
+      "fine_eur": 10000,
+      "date": "2026-12-11",
+      "year": null,
+      "sector": "Transportation and Energy",
+      "gdpr_articles": "Art. 32 (1) b), d), (2) GDPR",
+      "violation_type": "Insufficient technical and organisational measures to ensure information security",
+      "source_url": "",
+      "detail_url": "https://www.enforcementtracker.com/ETid-3468"
+    },
     {
       "etid": 3461,
       "country_code": "ROMANIA",
@@ -2695,6 +2710,21 @@
       "detail_url": "https://www.enforcementtracker.com/ETid-3250"
     },
     {
+      "etid": 3470,
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "authority": "Spanish Data Protection Authority (aepd)",
+      "party_hash": "2ec7fd6488dc",
+      "fine_eur": 2400,
+      "date": "2026-07-02",
+      "year": null,
+      "sector": "Industry and Commerce",
+      "gdpr_articles": "Art. 5 (1) c) GDPR, Art. 9 GDPR, Art. 13 GDPR",
+      "violation_type": "Non-compliance with general data processing principles",
+      "source_url": "",
+      "detail_url": "https://www.enforcementtracker.com/ETid-3470"
+    },
+    {
       "etid": 3304,
       "country_code": "LATVIA",
       "country": "Latvia",
@@ -3488,6 +3518,21 @@
       "violation_type": "Non-compliance with general data processing principles",
       "source_url": "",
       "detail_url": "https://www.enforcementtracker.com/ETid-3186"
+    },
+    {
+      "etid": 3469,
+      "country_code": "SPAIN",
+      "country": "Spain",
+      "authority": "Spanish Data Protection Authority (aepd)",
+      "party_hash": "0fc5fc5dd4a3",
+      "fine_eur": 1000,
+      "date": "2026-05-25",
+      "year": null,
+      "sector": "Individuals and Private Associations",
+      "gdpr_articles": "Art. 5 (1) f) GDPR, Art. 9 GDPR",
+      "violation_type": "Insufficient legal basis for data processing",
+      "source_url": "",
+      "detail_url": "https://www.enforcementtracker.com/ETid-3469"
     },
     {
       "etid": 3277,
